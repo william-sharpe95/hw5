@@ -1,5 +1,5 @@
 import { GoogleGenerativeAI } from '@google/generative-ai';
-import { CSV_TOOL_DECLARATIONS } from './csvTools';
+import { TOOL_DECLARATIONS } from './toolRegistry';
 
 const genAI = new GoogleGenerativeAI(process.env.REACT_APP_GEMINI_API_KEY || '');
 
@@ -33,8 +33,22 @@ async function loadSystemPrompt() {
 // useCodeExecution: pass true to use codeExecution tool (CSV/analysis),
 //                   false (default) to use googleSearch tool.
 // Note: Gemini does not support both tools simultaneously.
-export const streamChat = async function* (history, newMessage, imageParts = [], useCodeExecution = false) {
-  const systemInstruction = await loadSystemPrompt();
+const buildSystemInstruction = (base, context) => {
+  const parts = [base?.trim()].filter(Boolean);
+  if (context?.userContext) parts.push(context.userContext);
+  if (context?.channelContext) parts.push(context.channelContext);
+  if (context?.firstTurnContext) parts.push(context.firstTurnContext);
+  return parts.filter(Boolean).join('\n\n');
+};
+
+export const streamChat = async function* (
+  history,
+  newMessage,
+  imageParts = [],
+  useCodeExecution = false,
+  context = {}
+) {
+  const systemInstruction = buildSystemInstruction(await loadSystemPrompt(), context);
   const tools = useCodeExecution ? [CODE_EXEC_TOOL] : [SEARCH_TOOL];
   const model = genAI.getGenerativeModel({
     model: MODEL,
@@ -128,11 +142,11 @@ export const streamChat = async function* (history, newMessage, imageParts = [],
 // executeFn(toolName, args) → plain JS object with the result
 // Returns the final text response from the model.
 
-export const chatWithCsvTools = async (history, newMessage, csvHeaders, executeFn) => {
-  const systemInstruction = await loadSystemPrompt();
+export const chatWithTools = async (history, newMessage, csvHeaders, executeFn, context = {}) => {
+  const systemInstruction = buildSystemInstruction(await loadSystemPrompt(), context);
   const model = genAI.getGenerativeModel({
     model: MODEL,
-    tools: [{ functionDeclarations: CSV_TOOL_DECLARATIONS }],
+    tools: [{ functionDeclarations: TOOL_DECLARATIONS }],
   });
 
   const baseHistory = history.map((m) => ({
@@ -172,7 +186,7 @@ export const chatWithCsvTools = async (history, newMessage, csvHeaders, executeF
 
     const { name, args } = funcCall.functionCall;
     console.log('[CSV Tool]', name, args);
-    const toolResult = executeFn(name, args);
+    const toolResult = await executeFn(name, args);
     console.log('[CSV Tool result]', toolResult);
 
     // Log the call for persistence
@@ -183,9 +197,15 @@ export const chatWithCsvTools = async (history, newMessage, csvHeaders, executeF
       charts.push(toolResult);
     }
 
+    const responsePayload = toolResult?._imageType
+      ? { status: 'ok', _imageType: toolResult._imageType }
+      : toolResult?._chartType
+      ? { status: 'ok', _chartType: toolResult._chartType }
+      : toolResult;
+
     response = (
       await chat.sendMessage([
-        { functionResponse: { name, response: { result: toolResult } } },
+        { functionResponse: { name, response: { result: responsePayload } } },
       ])
     ).response;
   }

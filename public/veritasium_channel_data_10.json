@@ -1,0 +1,133 @@
+{
+  "channel": {
+    "title": "Veritasium",
+    "description": "Science and engineering videos by Derek Muller.",
+    "channel_id": "UCmG2EhfOwSjpPMrK63r7J7A",
+    "channel_url": "https://www.youtube.com/@veritasium",
+    "fetched_at": "2026-03-01T00:00:00.000Z",
+    "total_results": 10,
+    "source": "sample"
+  },
+  "videos": [
+    {
+      "title": "Why You Should Want to Be Wrong",
+      "description": "Exploring the value of being wrong in science.",
+      "transcript": null,
+      "duration": 804,
+      "release_date": "2023-08-20T16:00:00.000Z",
+      "view_count": 3860000,
+      "like_count": 142000,
+      "comment_count": 5900,
+      "video_url": "https://www.youtube.com/watch?v=example01",
+      "thumbnail_url": "https://i.ytimg.com/vi/example01/hqdefault.jpg"
+    },
+    {
+      "title": "The Simplest Math Problem No One Can Solve",
+      "description": "A deep dive into the Collatz conjecture.",
+      "transcript": null,
+      "duration": 1012,
+      "release_date": "2023-06-10T16:00:00.000Z",
+      "view_count": 7750000,
+      "like_count": 238000,
+      "comment_count": 11000,
+      "video_url": "https://www.youtube.com/watch?v=example02",
+      "thumbnail_url": "https://i.ytimg.com/vi/example02/hqdefault.jpg"
+    },
+    {
+      "title": "The Most Mysterious Star in the Universe",
+      "description": "What makes this star so strange?",
+      "transcript": null,
+      "duration": 932,
+      "release_date": "2023-03-05T16:00:00.000Z",
+      "view_count": 4280000,
+      "like_count": 170000,
+      "comment_count": 6700,
+      "video_url": "https://www.youtube.com/watch?v=example03",
+      "thumbnail_url": "https://i.ytimg.com/vi/example03/hqdefault.jpg"
+    },
+    {
+      "title": "This Is Not Yellow",
+      "description": "Color perception and why yellow is weird.",
+      "transcript": null,
+      "duration": 752,
+      "release_date": "2022-12-12T17:00:00.000Z",
+      "view_count": 6120000,
+      "like_count": 205000,
+      "comment_count": 9200,
+      "video_url": "https://www.youtube.com/watch?v=example04",
+      "thumbnail_url": "https://i.ytimg.com/vi/example04/hqdefault.jpg"
+    },
+    {
+      "title": "The Simplest Experiment That Shows Time Is Strange",
+      "description": "A surprising experiment about time.",
+      "transcript": null,
+      "duration": 948,
+      "release_date": "2022-09-18T16:00:00.000Z",
+      "view_count": 5120000,
+      "like_count": 189000,
+      "comment_count": 7400,
+      "video_url": "https://www.youtube.com/watch?v=example05",
+      "thumbnail_url": "https://i.ytimg.com/vi/example05/hqdefault.jpg"
+    },
+    {
+      "title": "The Asbestos Problem",
+      "description": "Why asbestos is still an issue.",
+      "transcript": null,
+      "duration": 1124,
+      "release_date": "2022-06-22T16:00:00.000Z",
+      "view_count": 4620000,
+      "like_count": 161000,
+      "comment_count": 6800,
+      "video_url": "https://www.youtube.com/watch?v=example06",
+      "thumbnail_url": "https://i.ytimg.com/vi/example06/hqdefault.jpg"
+    },
+    {
+      "title": "Why No One Has Measured the Speed of Light",
+      "description": "The myth about measuring light speed.",
+      "transcript": null,
+      "duration": 981,
+      "release_date": "2022-02-14T17:00:00.000Z",
+      "view_count": 8350000,
+      "like_count": 280000,
+      "comment_count": 12000,
+      "video_url": "https://www.youtube.com/watch?v=example07",
+      "thumbnail_url": "https://i.ytimg.com/vi/example07/hqdefault.jpg"
+    },
+    {
+      "title": "The Biggest Misconception in Chemistry",
+      "description": "Understanding common chemistry misconceptions.",
+      "transcript": null,
+      "duration": 873,
+      "release_date": "2021-11-06T17:00:00.000Z",
+      "view_count": 3920000,
+      "like_count": 145000,
+      "comment_count": 5100,
+      "video_url": "https://www.youtube.com/watch?v=example08",
+      "thumbnail_url": "https://i.ytimg.com/vi/example08/hqdefault.jpg"
+    },
+    {
+      "title": "Why Time Seems to Speed Up",
+      "description": "Why our perception of time changes.",
+      "transcript": null,
+      "duration": 645,
+      "release_date": "2021-07-01T16:00:00.000Z",
+      "view_count": 5580000,
+      "like_count": 196000,
+      "comment_count": 8700,
+      "video_url": "https://www.youtube.com/watch?v=example09",
+      "thumbnail_url": "https://i.ytimg.com/vi/example09/hqdefault.jpg"
+    },
+    {
+      "title": "The Weirdest Light in the Universe",
+      "description": "Exploring strange properties of light.",
+      "transcript": null,
+      "duration": 1004,
+      "release_date": "2021-03-08T17:00:00.000Z",
+      "view_count": 4460000,
+      "like_count": 167000,
+      "comment_count": 6100,
+      "video_url": "https://www.youtube.com/watch?v=example10",
+      "thumbnail_url": "https://i.ytimg.com/vi/example10/hqdefault.jpg"
+    }
+  ]
+}

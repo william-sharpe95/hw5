@@ -975,3 +975,381 @@
 .chat-empty-state p {
   margin: 0;
 }
+
+/* ── Tabs ─────────────────────────────────────────────────────────────── */
+.chat-tabs {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+}
+
+.chat-tabs button {
+  padding: 0.4rem 0.8rem;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s, border-color 0.18s;
+}
+
+.chat-tabs button.active {
+  background: rgba(99, 102, 241, 0.25);
+  border-color: rgba(99, 102, 241, 0.5);
+  color: #fff;
+}
+
+/* ── JSON badge + chip ─────────────────────────────────────────────── */
+.msg-json-badge {
+  display: inline-block;
+  margin-bottom: 0.4rem;
+  padding: 0.2rem 0.55rem;
+  background: rgba(248, 113, 113, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.72rem;
+  color: #fca5a5;
+}
+
+.json-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+  padding: 0.4rem 0.75rem 0.4rem 0.6rem;
+  background: rgba(248, 113, 113, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  border-radius: 20px;
+  max-width: 100%;
+}
+
+.json-chip-icon {
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.json-chip-name {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #fca5a5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 180px;
+}
+
+.json-chip-meta {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.73rem;
+  color: rgba(252, 165, 165, 0.7);
+  white-space: nowrap;
+}
+
+.json-chip-remove {
+  background: none;
+  border: none;
+  color: rgba(252, 165, 165, 0.7);
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  transition: color 0.15s;
+}
+
+.json-chip-remove:hover {
+  color: #fecaca;
+}
+
+/* ── Metric vs time chart ─────────────────────────────────────────────── */
+.metric-chart-wrap {
+  margin: 1rem 0 0.4rem;
+  padding: 0.9rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+}
+
+.metric-chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.metric-chart-actions {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.metric-chart-actions button {
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+.metric-chart-actions button.secondary {
+  background: rgba(99, 102, 241, 0.2);
+  border-color: rgba(99, 102, 241, 0.4);
+  color: #e0e7ff;
+}
+
+.metric-tooltip {
+  background: rgba(15, 15, 35, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.78rem;
+  color: #e2e8f0;
+}
+
+.metric-tooltip-title {
+  margin: 0 0 0.3rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.metric-tooltip-value {
+  margin: 0 0 0.2rem;
+}
+
+.metric-tooltip-sub {
+  margin: 0;
+  opacity: 0.7;
+}
+
+/* ── Generated images ───────────────────────────────────────────────── */
+.generated-image {
+  margin-top: 0.7rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.generated-image img {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+}
+
+.generated-image-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.4rem 0.6rem;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.generated-image-actions button {
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.72rem;
+  cursor: pointer;
+}
+
+/* ── Video card ─────────────────────────────────────────────────────── */
+.video-card {
+  display: flex;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+  padding: 0.6rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+}
+
+.video-card-thumb {
+  width: 120px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.video-card-thumb.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 0.7rem;
+}
+
+.video-card-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.25rem;
+}
+
+.video-card-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.video-card-action {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* ── Modal ──────────────────────────────────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 1.5rem;
+}
+
+.modal-content {
+  position: relative;
+  background: rgba(10, 10, 20, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 1rem;
+  width: min(90vw, 900px);
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.6rem;
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.modal-image img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.modal-download {
+  margin-top: 0.6rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.85);
+  cursor: pointer;
+}
+
+/* ── YouTube download tab ───────────────────────────────────────────── */
+.chat-tab-content {
+  padding: 1.5rem;
+  overflow-y: auto;
+}
+
+.yt-download h2 {
+  margin: 0 0 0.4rem;
+  color: #fff;
+}
+
+.yt-help {
+  color: rgba(255, 255, 255, 0.55);
+  margin-bottom: 1rem;
+}
+
+.yt-warning {
+  padding: 0.6rem 0.8rem;
+  background: rgba(248, 113, 113, 0.15);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  border-radius: 10px;
+  color: #fecaca;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.yt-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.yt-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.yt-form input {
+  padding: 0.7rem 0.9rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  color: #fff;
+}
+
+.yt-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.4rem;
+}
+
+.yt-actions button {
+  padding: 0.7rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(99, 102, 241, 0.4);
+  background: rgba(99, 102, 241, 0.8);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.yt-actions button.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.yt-progress {
+  margin-top: 1.2rem;
+}
+
+.yt-progress-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.yt-progress-fill {
+  height: 100%;
+  background: rgba(99, 102, 241, 0.9);
+}
+
+.yt-progress-meta {
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.yt-error {
+  margin-top: 0.8rem;
+  color: #fca5a5;
+}
